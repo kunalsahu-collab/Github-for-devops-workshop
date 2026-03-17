@@ -1,0 +1,21 @@
+git init: Initializes a new local Git repository in the current directory.
+git clone <url>: Creates a local copy of a remote repository.
+git config --global user.name "[name]": Sets the author name for all future commits.
+git config --global user.email "[email]": Sets the author email for all future commits.
+git status: Shows the status of files in the working directory, indicating new, modified, or staged files.
+git add <file>: Stages a specific file for the next commit.
+git add .: Stages all changed and new files in the current directory.
+git commit -m "[message]": Records staged changes as a new commit with a descriptive message.
+git push: Uploads local commits to the remote repository.
+git pull: Fetches changes from the remote repository and merges them into the current local branch. 
+git branch: Lists all local branches.
+git branch <branch-name>: Creates a new local branch.
+git checkout <branch-name>: Switches to a different branch (use git switch as a modern alternative).
+git checkout -b <new-branch>: Creates a new branch and switches to it in one command.
+git merge <branch-name>: Merges the specified branch's history into the current branch.
+git branch -d <branch-name>: Deletes a local branch (safe delete; fails if unmerged changes exist)
+git log: Displays the commit history. Use --oneline for a compact view or --graph to visualize the branching history.
+git diff: Shows unstaged changes in the working directory.
+git stash: Temporarily shelves changes you don't want to commit yet.
+git reset --hard HEAD~1: Undoes the last commit and permanently deletes all local changes associated with it (use with extreme caution).
+git revert <commit-hash>: Creates a new commit that undoes the changes of a specified commit, preserving project history
